@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Rishabh Tech Lab
 
-<!--
-**ranjanrishabh476-ai/ranjanrishabh476-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Practical, spec-first guides for **work-from-home desk setups**, **everyday tech gadgets**, and **AI productivity gear**.
 
-Here are some ideas to get you started:
+- **Website:** [ranjanrishabh476-ai.github.io](https://ranjanrishabh476-ai.github.io)
+- **Focus areas:** Ergonomic desk layouts, audio/video essentials, keyboards & mice, USB-C hubs, and smart charging setups.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Guides
+- [Work-From-Home Desk Setup Guide](https://ranjanrishabh476-ai.github.io/desk-setup-guide.html)
+- [Clear Audio & Video Essentials](https://ranjanrishabh476-ai.github.io/audio-video-guide.html)
+- [Everyday Productivity Gadgets](https://ranjanrishabh476-ai.github.io/productivity-gadgets.html)
+
+---
+*Disclosure: As an Amazon Associate, I earn from qualifying purchases.*
